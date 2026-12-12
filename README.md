@@ -9,6 +9,7 @@
 - https://x.com/leo_thoomaz/status/2131575169949086026
 - https://x.com/leo_thoomaz/status/2131590529226035578
 - https://x.com/leo_thoomaz/status/2131605517487509789
+- https://x.com/leo_thoomaz/status/2131620644764991783
 
 ## Main commands
 
